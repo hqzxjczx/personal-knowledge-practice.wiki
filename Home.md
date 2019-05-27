@@ -1,0 +1,11 @@
+Welcome to the personal-knowladge-practice wiki!
+
+```plantuml
+@startuml
+(First usecase)
+(Another usecase) as (UC2)  
+usecase UC3
+usecase (Last\nusecase) as UC4
+@enduml
+```
+
